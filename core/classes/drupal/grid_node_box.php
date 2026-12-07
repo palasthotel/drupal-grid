@@ -31,7 +31,7 @@ class grid_node_box extends grid_box {
 
 			// print_r($view_modes);
 
-			if (!array_key_exists($this->content->viewmode, $view_modes)){
+			if (!array_key_exists($this->content->viewmode ?? '', $view_modes)){
 			    $this->content->viewmode = grid_default_viewmode();
 			}
 			/** @var \Drupal\node\NodeAccessControlHandler $accesscontrolhandler */

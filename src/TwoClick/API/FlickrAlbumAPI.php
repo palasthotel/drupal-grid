@@ -31,7 +31,7 @@ class FlickrAlbumAPI extends ProviderAPIBase implements ProviderAPIInterface
     curl_setopt( $request, CURLOPT_RETURNTRANSFER, true );
     curl_setopt( $request, CURLOPT_HEADER, false );
     $result = curl_exec( $request );
-    curl_close( $request );
+    unset($request);
     $result           = json_decode( $result );
 
     $embedProperties = new EmbedProperties();

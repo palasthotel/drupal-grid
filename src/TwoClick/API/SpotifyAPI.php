@@ -27,7 +27,7 @@ class SpotifyAPI extends ProviderAPIBase implements ProviderAPIInterface {
       var_dump(curl_error($request));
       die();
     }
-    curl_close($request);
+    unset($request);
     $result = json_decode($result);
 
     return $result->thumbnail_url;
@@ -57,7 +57,7 @@ class SpotifyAPI extends ProviderAPIBase implements ProviderAPIInterface {
       var_dump(curl_error($request));
       die();
     }
-    curl_close($request);
+    unset($request);
     $result = json_decode($result);
 
 
