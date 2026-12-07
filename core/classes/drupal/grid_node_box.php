@@ -15,7 +15,10 @@ class grid_node_box extends grid_box {
 		$node=Node::load($this->content->nid);
 		if($node==FALSE)
 		{
-		  watchdog_exception("Grid", new Exception("Node Lost"), "Node Lost, Node-ID:".$this->content->nid." on Grid-ID:".$this->grid->gridid, array(), "warning");
+		  \Drupal::logger('grid')->warning('Node lost, Node-ID: @nid on Grid-ID: @grid_id', [
+		    '@nid' => $this->content->nid,
+		    '@grid_id' => $this->grid->gridid,
+		  ]);
 			return (string)t("Node is lost");
 		}
 		if($editmode)
