@@ -1,5 +1,18 @@
 # Changelog
 
+## [3.2.0](https://github.com/palasthotel/drupal-grid/compare/v3.1.0...v3.2.0) (2026-12-07)
+
+
+### Features
+
+* add a showTitle option to the two-click embedder ([f6f5240](https://github.com/palasthotel/drupal-grid/commit/f6f524005905afdce907440cf0dd555af75314d3))
+
+
+### Bug Fixes
+
+* avoid PHP 8.5 deprecations ([177034b](https://github.com/palasthotel/drupal-grid/commit/177034b51a43197a325d03879eb2f05d0911b446))
+* replace watchdog_exception() removed in Drupal 11 ([c793cba](https://github.com/palasthotel/drupal-grid/commit/c793cbaaaf94412057a6ddbf08c0d55457856367))
+
 ## [3.1.0](https://github.com/palasthotel/drupal-grid/compare/v3.0.0...v3.1.0) (2026-11-24)
 
 
