@@ -204,7 +204,7 @@ class grid_video_box extends grid_static_base_box {
         var_dump(curl_error($request));
         die();
       }
-      curl_close($request);
+      unset($request);
       $result=json_decode($result);
       $html=$result->html;
       $html=str_replace("src=\"http://", "src=\"".$scheme."://", $html);
@@ -238,7 +238,7 @@ class grid_video_box extends grid_static_base_box {
       curl_setopt($request,CURLOPT_RETURNTRANSFER,TRUE);
       curl_setopt($request,CURLOPT_HEADER,FALSE);
       $result=curl_exec($request);
-      curl_close($request);
+      unset($request);
       $result=json_decode($result);
       $html=$result->html;
       $html=str_replace("src=\"http://", "src=\"".$scheme."://", $html);
@@ -266,7 +266,7 @@ class grid_video_box extends grid_static_base_box {
       curl_setopt($request,CURLOPT_RETURNTRANSFER,TRUE);
       curl_setopt($request, CURLOPT_HEADER, FALSE);
       $result=curl_exec($request);
-      curl_close($request);
+      unset($request);
       $result=json_decode($result);
       $this->content->html=$result->html;
     }

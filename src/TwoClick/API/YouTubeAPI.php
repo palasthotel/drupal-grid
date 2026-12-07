@@ -136,7 +136,7 @@ class YouTubeAPI extends ProviderAPIBase implements ProviderAPIInterface
       var_dump(curl_error($request));
       die();
     }
-    curl_close($request);
+    unset($request);
     $result = json_decode($result);
 
     if (is_null($result)) return $this->defaultInfos($url);
@@ -177,7 +177,7 @@ class YouTubeAPI extends ProviderAPIBase implements ProviderAPIInterface
     curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
     curl_exec($ch);
     $youTubeUrl = curl_getinfo($ch, CURLINFO_EFFECTIVE_URL);;
-    curl_close($ch);
+    unset($ch);
 
 
     $parsed = parse_url($youTubeUrl);
@@ -256,7 +256,7 @@ class YouTubeAPI extends ProviderAPIBase implements ProviderAPIInterface
     curl_setopt($ch, CURLOPT_FILE, $fp);
     curl_setopt($ch, CURLOPT_HEADER, 0);
     curl_exec($ch);
-    curl_close($ch);
+    unset($ch);
 
     fclose($fp);
   }

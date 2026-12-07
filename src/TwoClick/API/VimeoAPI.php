@@ -32,7 +32,7 @@ class VimeoAPI extends ProviderAPIBase implements ProviderAPIInterface
       curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
       curl_setopt($ch, CURLOPT_HEADER, false);
       $thumbnailresult = curl_exec($ch);
-      curl_close($ch);
+      unset($ch);
 
 
       if ($thumbnailresult) {
@@ -48,7 +48,7 @@ class VimeoAPI extends ProviderAPIBase implements ProviderAPIInterface
         curl_setopt($ch, CURLOPT_FILE, $fp);
         curl_setopt($ch, CURLOPT_HEADER, false);
         curl_exec($ch);
-        curl_close($ch);
+        unset($ch);
         fclose($fp);
       }
     }
@@ -74,7 +74,7 @@ class VimeoAPI extends ProviderAPIBase implements ProviderAPIInterface
     curl_setopt($request, CURLOPT_RETURNTRANSFER, true);
     curl_setopt($request, CURLOPT_HEADER, false);
     $result = curl_exec($request);
-    curl_close($request);
+    unset($request);
     $result = json_decode($result);
 
     if (is_null($result) || isset($result->error)) return $this->defaultInfos($url);
