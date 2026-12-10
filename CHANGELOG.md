@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.2.1](https://github.com/palasthotel/drupal-grid/compare/v3.2.0...v3.2.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* stop moving the box and container editor's controls ([4df486b](https://github.com/palasthotel/drupal-grid/commit/4df486b2159f967c74d6f34d74341a7aea107931))
+
 ## [3.2.0](https://github.com/palasthotel/drupal-grid/compare/v3.1.0...v3.2.0) (2026-12-07)
 
 
