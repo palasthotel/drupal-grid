@@ -13,9 +13,3 @@ body,
 .grid-toolbar .grid-tool-list{
 	padding:0px;
 }
-.grid-editor-controls .grid-editor-control{
-	right: 180px;
-}
-.grid-editor-controls .grid-editor-control:hover{
-	right: 80px;
-}
