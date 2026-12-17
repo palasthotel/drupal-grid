@@ -1,5 +1,14 @@
 # Changelog
 
+## [3.2.1](https://github.com/palasthotel/drupal-grid/compare/v3.2.0...v3.2.1) (2026-12-17)
+
+
+### Bug Fixes
+
+* require grid library 3.3.1 ([34976df](https://github.com/palasthotel/drupal-grid/commit/34976df7cbf9951dff1d30a7bea869cbfe756ca8))
+* require grid library 3.3.2 ([3c7cbed](https://github.com/palasthotel/drupal-grid/commit/3c7cbed927df2a7e9f1b287d34385248f6c7eb5a))
+* stop moving the box and container editor's controls ([4df486b](https://github.com/palasthotel/drupal-grid/commit/4df486b2159f967c74d6f34d74341a7aea107931))
+
 ## [3.2.0](https://github.com/palasthotel/drupal-grid/compare/v3.1.0...v3.2.0) (2026-12-07)
 
 
